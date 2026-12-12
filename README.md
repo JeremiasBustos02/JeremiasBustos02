@@ -2,12 +2,13 @@
 
 # Jeremías Bustos
 
-### Java Backend Developer Jr | Spring Boot · PostgreSQL | AI-assisted development
+### Desarrollador Java Full Stack Jr | Spring Boot · React · PostgreSQL | Sistemas de gestión y productos web a medida
 
-Desarrollo aplicaciones web y sistemas de gestión, con foco en backend con **Java y Spring Boot**.
+Desarrollo aplicaciones web y sistemas de gestión de punta a punta: backend con **Java y Spring Boot** y frontend con **React y TypeScript**.
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-jeremiasbustos.vercel.app-16233F?style=for-the-badge&logo=vercel&logoColor=white)](https://jeremiasbustos.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeremías_Bustos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremiasbustos)
 [![GitHub](https://img.shields.io/badge/GitHub-JeremiasBustos02-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JeremiasBustos02)
 [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeremias.e.bustos@gmail.com)
@@ -18,9 +19,9 @@ Desarrollo aplicaciones web y sistemas de gestión, con foco en backend con **Ja
 
 ## Sobre mí
 
-Soy **Desarrollador Java Backend Junior** y Técnico Universitario en Desarrollo de Aplicaciones Informáticas por **UNICEN**.
+Soy **Desarrollador Full Stack Junior** y Técnico Universitario en Desarrollo de Aplicaciones Informáticas por **UNICEN**.
 
-Trabajo principalmente con **Java, Spring Boot y PostgreSQL**, complementando el desarrollo backend con **React y TypeScript** cuando el proyecto lo requiere.
+Trabajo con **Java y Spring Boot** en el backend, **React y TypeScript** en el frontend y **PostgreSQL** como base de datos.
 
 Actualmente:
 
